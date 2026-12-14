@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>内蒙古自治区安全生产培训一体化监管系统</title>
+  <style>
+    :root {
+      --text-1: #1d2129;
+      --text-2: #4e5969;
+      --text-3: #86909c;
+      --border: #e5e6eb;
+      --fill-2: #f7f8fa;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: #fff;
+      color: var(--text-1);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "noto sans", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 22px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      width: 100%;
+      max-width: 672px;
+      margin: 0 auto;
+      padding: 0 8px;
+    }
+    .content {
+      min-height: calc(100vh - 48px);
+      padding-bottom: 48px;
+    }
+    .card {
+      width: 100%;
+      background: #fff;
+    }
+    .card-header {
+      min-height: 46px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card-title {
+      margin: 0;
+      color: var(--text-1);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 25px;
+    }
+    .card-body { padding: 16px; }
+    .avatar-wrap {
+      position: relative;
+      padding-bottom: 48px;
+    }
+    .avatar {
+      display: block;
+      width: 120px;
+      height: 168px;
+      object-fit: cover; object-position: center top;
+      border-radius: 2px;
+      background: var(--fill-2);
+    }
+    .desc-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .desc-table td {
+      vertical-align: top;
+      text-align: left;
+      word-break: break-word;
+    }
+    .plain .label {
+      width: 76px;
+      padding: 0 20px 16px 0;
+      color: var(--text-3);
+      font-weight: 500;
+      line-height: 22px;
+      white-space: nowrap;
+    }
+    .plain .value {
+      padding: 0 20px 16px 0;
+      color: var(--text-1);
+      font-weight: 400;
+      line-height: 22px;
+    }
+    .divider {
+      height: 1px;
+      margin: 20px 0;
+      background: var(--border);
+      border: 0;
+    }
+    .bordered-wrap {
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 2px;
+    }
+    .bordered {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .bordered .label,
+    .bordered .value {
+      padding: 9px 20px;
+      border-bottom: 1px solid var(--border);
+      line-height: 22px;
+    }
+    .bordered .label {
+      width: 96.5px;
+      color: var(--text-3);
+      font-weight: 500;
+      background: var(--fill-2);
+      white-space: nowrap;
+    }
+    .bordered .value {
+      color: var(--text-1);
+      font-weight: 400;
+      background: #fff;
+    }
+    .bordered tr:last-child td { border-bottom: 0; }
+    @media (max-width: 560px) {
+      .page { padding: 0 8px; }
+      .card-header { padding: 10px 12px; }
+      .card-body { padding: 12px; }
+      .avatar-wrap { padding-bottom: 32px; }
+      .plain .label { width: 72px; padding-right: 12px; }
+      .plain .value { padding-right: 0; }
+      .bordered .label { width: 88px; padding-left: 12px; padding-right: 12px; }
+      .bordered .value { padding-left: 12px; padding-right: 12px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .page { max-width: none; padding: 0; }
+      .content { min-height: auto; padding-bottom: 0; }
+      .card-header { border-bottom: 1px solid var(--border); }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="content">
+      <section class="card" aria-labelledby="user-title">
+        <header class="card-header">
+          <h1 class="card-title" id="user-title">用户信息</h1>
+        </header>
+        <div class="card-body">
+          <div class="avatar-wrap">
+            <img class="avatar" src="./zhangfuxing.jpg" alt="张福信的证件照片" width="120" height="168">
+          </div>
+          <table class="desc-table plain">
+            <tbody>
+              <tr><td class="label">用户姓名</td><td class="value">张福信</td></tr>
+<tr><td class="label">证件号码</td><td class="value">231025198204154317</td></tr>
+<tr><td class="label">工作岗位</td><td class="value">锚杆支护工</td></tr>
+<tr><td class="label">企业名称</td><td class="value">内蒙古大唐国际准格尔矿业有限公司</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <section class="card" aria-label="培训信息">
+        <div class="card-body">
+          <div class="bordered-wrap">
+            <table class="bordered">
+              <tbody>
+                <tr><td class="label bordered-label">培训时间</td><td class="value">2026-12-01至2026-12-09</td></tr>
+<tr><td class="label bordered-label">班级名称</td><td class="value">分校2026年960期</td></tr>
+<tr><td class="label bordered-label">培训单位</td><td class="value">国家矿山安全监察局内蒙古局安全培训中心鄂尔多斯分校</td></tr>
+<tr><td class="label bordered-label">课时数</td><td class="value">72</td></tr>
+<tr><td class="label bordered-label">成绩</td><td class="value">84</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider">
+    </div>
+  </main>
+</body>
+</html>
